@@ -16,7 +16,7 @@ Often community members will ask to see the serial output in order to help you t
 
 # Q: How do I view the serial log?
 ## A:
-It depends on your operating system. See the below sections for Windows, Mac, and Linux.
+It depends on your operating system. See the below sections for Windows, Mac, and Linux. Click the Arrow next to the operating system name to expand the instructions.
 <details>
 
 <summary><h2>Windows</h2></summary>
@@ -33,8 +33,10 @@ It depends on your operating system. See the below sections for Windows, Mac, an
 > 
 > 
 >>  If you get a black box and nothing else, you can try resetting the OSSM board with the reset button on it while it is still plugged into USB.
+> 
 >>  If it is still empty or contains weird symbols then make sure you set the speed to '115200'
 >>  ![Com12-Empty](https://github.com/user-attachments/assets/2b7b89ed-d758-4fa5-94f5-cb6d590259eb)
+> 
 >>  If it gives you a 'E0 - Timeout' Error after servo initialization and it goes no further than that, you did not plug your power supply into the OSSM board to power up the servo. Note: You have successfully begun reading the serial log at this point, but you want to have the servo powered on so it will try and home.
 > > > ![NoPowerToServo](https://github.com/user-attachments/assets/2ac76a36-da0f-45fc-bf6d-7f723d6d64ed )
 > 
@@ -48,9 +50,29 @@ It depends on your operating system. See the below sections for Windows, Mac, an
 
 
 
+<details>
+<summary><h2>MAC</h2></summary>
 
-## MAC
+> 1. Open Terminal, then type `ls /dev/cu.*` and make mental note of what is returned.
+> 
+> 2.Connect the OSSM board to your MAC. Click 'Allow' When it asks you if you want Silicon Labs USB to UART to connect.
+> ![1](https://github.com/user-attachments/assets/003c6da7-7229-43c3-9080-b46b3301d08c)
+> 
+> 2. In the terminal window type `ls /dev/cu.*` again and note the new item that popped up. In my example it is 'dev/cu.usbserial-0001'
+> ![2](https://github.com/user-attachments/assets/366db0b1-d56a-44aa-a886-370c36c2600e)
+>
+> 3. In the terminal window type `screen /dev/cu.usbserial-0001 115200`, making sure to replace my usbserial-0001 example with whatever new item you found in step two above.
+> ![3](https://github.com/user-attachments/assets/a824c555-3988-4c40-8a89-2dc309f4552c)
+>
+> > If you get an empty response and it seems like nothing is happening, , you can try resetting the OSSM board with the reset button on it while it is still plugged into USB.
+> 
+>>  If it is still empty or contains weird symbols then make sure you set the speed to '115200' by including the speed setting at the end of the screen command.
+>>  If it gives you a 'E0 - Timeout' Error after servo initialization and it goes no further than that, you did not plug your power supply into the OSSM board to power up the servo. Note: You have successfully begun reading the serial log at this point, but you want to have the servo powered on so it will try and home.
+> 
+> Here is what mine looks like when I am successfully reading the serial log and it has completed the homing process; "Found home - Ready to rumble!"
+>![4](https://github.com/user-attachments/assets/1c6deb4e-02cc-4469-858a-56577fe9167b)
 
+</details>
 ## Linux
 
 
