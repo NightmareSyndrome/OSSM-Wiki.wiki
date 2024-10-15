@@ -1,10 +1,11 @@
 # Q: Why would I want view the serial log?
-## A:
-Often community members will ask to see the serial output in order to help you troubleshoot a problem. Viewing the serial output log is one of the only ways to 'see' what the control board is doing from a software standpoint. It will contain information like: homing, errors, and current status.
+**A:**
+ Often community members will ask to see the serial output in order to help you troubleshoot a problem. Viewing the serial output log is one of the only ways to 'see' what the control board is doing from a software standpoint. It will contain information like: homing, errors, and current status.
 
 
 # Q: When would I need to view the serial log?
-## A:
+**A:**
+ This is not an exhaustive list, but some examples;
 * Your OSSM doesn't home automatically.
 * Your OSSM doesn't use the full length of available rail during homing.
 * Homing takes too long.
@@ -15,8 +16,8 @@ Often community members will ask to see the serial output in order to help you t
 
 
 # Q: How do I view the serial log?
-## A:
-It depends on your operating system. See the below sections for Windows, Mac, and Linux. Click the Arrow next to the operating system name to expand the instructions.
+**A:**
+ It depends on your operating system. See the below sections for Windows, Mac, and Linux. Click the Arrow next to the operating system name to expand the instructions.
 <details>
 
 <summary><h2>Windows</h2></summary>
