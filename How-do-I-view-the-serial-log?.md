@@ -73,6 +73,9 @@ It depends on your operating system. See the below sections for Windows, Mac, an
 >![4](https://github.com/user-attachments/assets/1c6deb4e-02cc-4469-858a-56577fe9167b)
 
 </details>
-## Linux
 
+<details>
+<summary><h2>Linux</h2></summary>
+> 1. Coming soon
 
+</details>
